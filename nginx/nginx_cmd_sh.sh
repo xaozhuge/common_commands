@@ -42,4 +42,6 @@ stop() {
     $nginxd -s stop
     RETVAL=$?
     echo
+    [ $RETVAL = 0 ] && rm -f /var/lock/nginx
+}
 
