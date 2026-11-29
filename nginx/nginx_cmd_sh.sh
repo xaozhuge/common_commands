@@ -45,3 +45,5 @@ stop() {
     [ $RETVAL = 0 ] && rm -f /var/lock/nginx
 }
 
+# reload nginx service functions
+
