@@ -47,4 +47,5 @@ stop() {
 
 # reload nginx service functions
 reload() {
+    echo -n $"Reloading $prog!"
 
