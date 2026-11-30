@@ -46,4 +46,5 @@ stop() {
 }
 
 # reload nginx service functions
+reload() {
 
