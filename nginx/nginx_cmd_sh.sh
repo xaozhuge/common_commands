@@ -50,4 +50,6 @@ reload() {
     echo -n $"Reloading $prog!"
     $nginxd -s reload
     RETVAL=$?
+    echo
+}
 
