@@ -60,4 +60,6 @@ start)
         ;;
 
 stop)
+        stop
+        ;;
 
