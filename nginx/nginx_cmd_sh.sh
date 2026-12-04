@@ -67,3 +67,5 @@ reload)
         reload
         ;;
 
+restart)
+
