@@ -68,4 +68,5 @@ reload)
         ;;
 
 restart)
+        stop
 
