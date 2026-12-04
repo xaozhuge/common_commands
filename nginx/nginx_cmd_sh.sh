@@ -64,4 +64,6 @@ stop)
         ;;
 
 reload)
+        reload
+        ;;
 
