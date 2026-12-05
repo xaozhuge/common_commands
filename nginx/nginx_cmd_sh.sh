@@ -72,3 +72,5 @@ restart)
         start
         ;;
 
+*)
+
