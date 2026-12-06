@@ -74,4 +74,6 @@ restart)
 
 *)
         echo $"Usage: $prog {start|stop|restart|reload|help}"
+        exit 1
 
+        
