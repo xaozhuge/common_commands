@@ -77,3 +77,5 @@ restart)
         exit 1
 esac
 
+exit $RETVAL
+
