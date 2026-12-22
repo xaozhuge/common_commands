@@ -15,4 +15,5 @@ PRO: 商用版
 
 Vega 8: 
 1.1 Vega: AMD 的 GPU 微架构代号 (GCN 5.0 世代), 2017 年随 Ryzen 移动版推出. 它是架构名, 不是型号
+1.2 8: 指 8 个 CU (Compute Unit, 计算单元), 每个 CU 含 64 个流处理器(Shader)，因此总共 512 个流处理器, 核心频率 2000 MHz
 
