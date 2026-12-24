@@ -24,4 +24,5 @@ Vega 8:
 基准 / 加速频率: 3.8 GHz / 4.6 GHz
 缓存: L2 4 MB + L3 16 MB
 集成显卡: Radeon Graphics（Vega 8），8 CU，2000 MHz
+TDP: 65 W
 
