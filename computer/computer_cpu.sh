@@ -25,4 +25,5 @@ Vega 8:
 缓存: L2 4 MB + L3 16 MB
 集成显卡: Radeon Graphics（Vega 8），8 CU，2000 MHz
 TDP: 65 W
+插槽 / 平台: AM4, PCIe 3.0
 
